@@ -1,0 +1,20 @@
+# AgentMesh Configuration
+engine:
+  max_retries: 3
+  timeout: 300
+  parallel_workers: 4
+
+models:
+  primary: "mimo"
+  fallback: "claude"
+  routing:
+    complexity_threshold: 0.7
+
+logging:
+  level: "INFO"
+  format: "json"
+  output: "logs/app.log"
+
+metrics:
+  enabled: true
+  port: 9090
